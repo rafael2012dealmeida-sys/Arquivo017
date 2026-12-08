@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registro 03</title>
+<style>
+body {
+  background: #0b0b0b;
+  color: #aaa;
+  font-family: monospace;
+  padding: 30px;
+}
+h1 { color: #999; }
+hr { border: 1px solid #333; }
+.red { color: #8b0000; }
+.small { color: #555; }
+</style>
+</head>
+<body>
+
+<h1>REGISTRO 03</h1>
+<hr>
+
+<p>ARQUIVO: 017-06</p>
+<p>DATA DO DOCUMENTO: 13/09/2004</p>
+<p>SETOR: ADMINISTRAÇÃO</p>
+
+<br>
+
+<p>RELATÓRIO INTERNO</p>
+
+<p>O funcionário responsável pelo
+monitoramento não retornará amanhã.</p>
+
+<p>Seu acesso será removido após
+a ocorrência.</p>
+
+<br>
+
+<p class="red">ORDEM: NÃO INVESTIGAR.</p>
+
+<hr>
+
+<p class="small">Documento restrito.</p>
+
+<!-- DATA DE REGISTRO: 12/09/2004 -->
+
+</body>
+</html>

@@ -4,64 +4,52 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Documento 017 - Confidencial</title>
+<title>Acesso restrito</title>
 <style>
 body {
-  background: #050505;
-  color: #999;
+  background: #080808;
+  color: #888;
   font-family: monospace;
-  padding: 30px;
-  line-height: 1.7;
+  text-align: center;
+  padding: 60px 20px;
 }
 h1 { color: #8b0000; }
-hr { border: 1px solid #333; }
-.red { color: #8b0000; }
-.small { color: #444; }
+input, button {
+  background: #111;
+  color: #aaa;
+  border: 1px solid #444;
+  padding: 12px;
+  font-family: monospace;
+}
 </style>
 </head>
 <body>
 
-<h1>DOCUMENTO 017</h1>
-<hr>
-
-<p>CLASSIFICAÇÃO: ULTRASSECRETO</p>
-<p>STATUS: ENCERRADO</p>
-<p>DATA: 16/09/2004</p>
+<h1>ÁREA RESTRITA</h1>
+<p>DOCUMENTO CLASSIFICADO</p>
+<p>AUTORIZAÇÃO NECESSÁRIA</p>
 
 <br>
 
-<p>RELATÓRIO DE ENCERRAMENTO</p>
+<input id="senha" type="password" placeholder="Código de acesso">
 
-<p>Após análise dos registros anteriores,
-foi constatado que o funcionário não
-estava sendo monitorado.</p>
+<button onclick="verificar()">ENTRAR</button>
 
-<p>Ele era o responsável pelo monitoramento.</p>
+<p id="mensagem"></p>
 
-<br>
+<script>
+function verificar() {
+  const senha = document.getElementById("senha").value;
 
-<p>Todos os relatórios foram escritos
-utilizando suas credenciais.</p>
-
-<p>Inclusive os documentos registrados
-após seu desaparecimento.</p>
-
-<br>
-
-<hr>
-
-<p class="red">OBSERVAÇÃO FINAL:</p>
-
-<p>O sistema continua recebendo relatórios.</p>
-
-<p>Não existe funcionário ativo
-associado à conta.</p>
-
-<br>
-
-<p class="small">ENCERRAMENTO AUTORIZADO.</p>
-
-<!-- ELE AINDA ESTÁ ESCREVENDO -->
+  if (senha === "1704") {
+    window.location.href = "registro-final.html";
+  } else {
+    document.getElementById("mensagem").innerText =
+      "ACESSO NEGADO.";
+  }
+}
+</script>
 
 </body>
 </html>
+

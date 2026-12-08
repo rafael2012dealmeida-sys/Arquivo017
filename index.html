@@ -4,75 +4,154 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Arquivo 17 - Registro</title>
+<title>Sistema de Arquivos Internos</title>
+
 <style>
+* {
+  box-sizing: border-box;
+}
+
 body {
-  background: #0b0b0b;
+  background: #090909;
   color: #aaa;
   font-family: monospace;
-  padding: 30px;
+  margin: 0;
+  padding: 20px;
 }
-h1 { color: #aaa; }
-hr { border: 1px solid #333; }
-.red { color: #8b0000; }
-.small { color: #555; font-size: 12px; }
+
+.container {
+  max-width: 700px;
+  margin: auto;
+}
+
+header {
+  border-bottom: 1px solid #444;
+  padding-bottom: 15px;
+}
+
+h1 {
+  color: #aaa;
+  letter-spacing: 3px;
+  font-size: 25px;
+}
+
+.subtitle {
+  color: #555;
+  font-size: 11px;
+}
+
+.status {
+  border: 1px solid #333;
+  padding: 12px;
+  margin-top: 25px;
+  background: #0d0d0d;
+}
+
+.green {
+  color: #667d61;
+}
+
+.section {
+  margin-top: 35px;
+}
+
+h2 {
+  color: #777;
+  font-size: 14px;
+  border-bottom: 1px solid #292929;
+  padding-bottom: 10px;
+}
+
+.document {
+  border-bottom: 1px solid #222;
+  padding: 15px 5px;
+}
+
+.document a {
+  color: #aaa;
+  text-decoration: none;
+}
+
+.document a:hover {
+  color: white;
+}
+
+.info {
+  color: #555;
+  font-size: 11px;
+  margin-top: 7px;
+}
+
+.restricted {
+  color: #8b0000 !important;
+}
+
+footer {
+  margin-top: 50px;
+  border-top: 1px solid #333;
+  padding-top: 15px;
+  color: #444;
+  font-size: 10px;
+}
+
 </style>
 </head>
+
 <body>
+<div class="container">
 
-<h1>ARQUIVO 17</h1>
-<hr>
+<header>
+  <p class="subtitle">SISTEMA INTERNO DE DOCUMENTAÇÃO</p>
+  <h1>ARQUIVO 17</h1>
+  <p class="subtitle">UNIDADE DE REGISTROS E MONITORAMENTO</p>
+</header>
 
-<p>DEPARTAMENTO DE REGISTROS INTERNOS</p>
-<p>DOCUMENTO Nº 017-04</p>
+<div class="status">
+  SISTEMA: <span class="green">OPERACIONAL</span><br><br>
+  ACESSO: LIMITADO<br><br>
+  ÚLTIMA SINCRONIZAÇÃO: 16/09/2004
+</div>
 
-<br>
+<div class="section">
+<h2>ÍNDICE DE DOCUMENTOS</h2>
 
-<p>FUNCIONÁRIO: [DADOS INDISPONÍVEIS]</p>
-<p>STATUS: <span class="red">AUSENTE</span></p>
-<p>ÚLTIMO REGISTRO: 14/09/2004</p>
+<div class="document">
+<a href="index.html">017-04 — REGISTRO DE FUNCIONÁRIO</a>
+<div class="info">14/09/2004 | ADMINISTRAÇÃO</div>
+</div>
 
-<br>
+<div class="document">
+<a href="registro-02.html">017-05 — RELATÓRIO DE MONITORAMENTO</a>
+<div class="info">15/09/2004 | MONITORAMENTO</div>
+</div>
 
-<p>Observação administrativa:</p>
+<div class="document">
+<a href="registro-03.html">017-06 — RELATÓRIO INTERNO</a>
+<div class="info">13/09/2004 | ADMINISTRAÇÃO</div>
+</div>
 
-<p>O funcionário não compareceu ao setor
-durante o expediente.</p>
+</div>
 
-<p>Seu acesso, entretanto, foi registrado
-normalmente durante a madrugada.</p>
+<div class="section">
+<h2>DOCUMENTOS ESPECIAIS</h2>
 
-<br>
-
-<hr>
-
-<p class="small">NOTA: Não existem registros de entrada
-ou saída associados ao funcionário.</p>
-
-<p class="small">Documento arquivado.</p>
-
-  <br>
-<hr>
-
-<p>DOCUMENTOS RELACIONADOS:</p>
-
-  <br><br>
-
-<a href="restrito.html" style="color:#8b0000;">
+<div class="document">
+<a class="restricted" href="restrito.html">
 ACESSO AO SISTEMA RESTRITO
 </a>
+<div class="info">AUTORIZAÇÃO NECESSÁRIA</div>
+</div>
 
-  <br><br>
+</div>
 
-<a href="registro-03.html" style="color:#777;">
-ACESSAR REGISTRO 017-06
-</a>
+<footer>
+DEPARTAMENTO DE REGISTROS INTERNOS<br>
+ARQUIVO 17 — TODOS OS DIREITOS RESERVADOS<br><br>
+STATUS DO SERVIDOR: ATIVO
+</footer>
 
-<a href="registro-02.html" style="color:#777;">
-ACESSAR REGISTRO 017-05
-</a>
+<!-- ÚLTIMA SINCRONIZAÇÃO: 17/09/2004 -->
 
-<!-- NÃO FOI A PRIMEIRA VEZ -->
-
+</div>
 </body>
 </html>
